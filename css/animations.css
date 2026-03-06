@@ -1,0 +1,59 @@
+/* ===== ANIMACIONES GLOBALES ===== */
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fade in up */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover en tarjetas de proyectos */
+.project-card img {
+    transition: transform 0.5s;
+}
+
+.project-card .overlay {
+    transition: opacity 0.5s;
+}
+
+.overlay h3,
+.overlay p {
+    transform: translateY(20px);
+    transition: transform 0.5s;
+}
+
+.project-card:hover .overlay h3,
+.project-card:hover .overlay p {
+    transform: translateY(0);
+}
+
+/* Botón con flecha */
+.btn i {
+    transition: transform 0.3s;
+}
+
+.btn:hover i {
+    transform: translateX(5px);
+}
+
+/* Efecto sutil en servicio cards */
+.service-card {
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}

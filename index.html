@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Nódulo · Arquitectura</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Nuestros CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Navegación minimalista -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Nódulo<span>Arquitectura</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#estudio">Estudio</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO CAROUSEL CON CASCADA DE TEXTO -->
+    <section id="inicio" class="hero-carousel">
+        <div class="carousel-container" id="carousel">
+            <!-- Slide 1 -->
+            <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <p class="cascade-item-1">Arquitectura contemporánea</p>
+                    <h2 class="cascade-item-2">Diseñamos espacios únicos</h2>
+                    <h1 class="cascade-item-3">Arquitectura que <span class="copper-text">transforma ciudades</span></h1>
+                    <a href="#proyectos" class="btn btn-outline cascade-item-4">Explorar proyectos <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <p class="cascade-item-1">Diseño estructural</p>
+                    <h2 class="cascade-item-2">Espacios que inspiran</h2>
+                    <h1 class="cascade-item-3">Innovación y <span class="copper-text">elegancia</span></h1>
+                    <a href="#proyectos" class="btn btn-outline cascade-item-4">Ver proyectos <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+                <div class="slide-content">
+                    <p class="cascade-item-1">Estudio de arquitectura</p>
+                    <h2 class="cascade-item-2">Más de 20 años de experiencia</h2>
+                    <h1 class="cascade-item-3">Proyectos que <span class="copper-text">perduran</span></h1>
+                    <a href="#estudio" class="btn btn-outline cascade-item-4">Conocer estudio <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles del carrusel -->
+        <button class="carousel-control prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-control next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        
+        <!-- Indicadores -->
+        <div class="carousel-indicators" id="carouselIndicators">
+            <span class="indicator active" data-index="0"></span>
+            <span class="indicator" data-index="1"></span>
+            <span class="indicator" data-index="2"></span>
+        </div>
+    </section>
+
+    <!-- SOBRE EL ESTUDIO -->
+    <section id="estudio" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <p class="section-subtitle">Nódulo Arquitectura</p>
+                    <h2>Diseñamos el <span class="copper-text">futuro</span> de las ciudades</h2>
+                    <p>Fundado en 2005, nuestro estudio reúne a un equipo multidisciplinario de arquitectos, diseñadores y urbanistas apasionados por crear espacios que mejoran la calidad de vida de las personas.</p>
+                    <p>Creemos en una arquitectura sostenible, funcional y estéticamente atemporal. Cada proyecto es una oportunidad para innovar y aportar valor al entorno urbano.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">+120</span>
+                            <span class="stat-label">Proyectos realizados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20</span>
+                            <span class="stat-label">Años de experiencia</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Premios internacionales</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1541976844346-f18aeac57b06?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Arquitectos trabajando">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS DESTACADOS (GALERÍA GRID) -->
+    <section id="proyectos" class="featured-projects">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Portafolio</p>
+                <h2>Proyectos <span class="copper-text">destacados</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vivienda">
+                    <div class="overlay">
+                        <h3>Casa Mirador</h3>
+                        <p>La Cala, Málaga · Residencial</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <!-- Proyecto 2 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Oficinas">
+                    <div class="overlay">
+                        <h3>Torre Corporativa</h3>
+                        <p>Madrid · Comercial</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <!-- Proyecto 3 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hotel">
+                    <div class="overlay">
+                        <h3>Hotel Boutique</h3>
+                        <p>Barcelona · Hotelero</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <!-- Proyecto 4 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Museo">
+                    <div class="overlay">
+                        <h3>Museo de Arte</h3>
+                        <p>Bilbao · Cultural</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <!-- Proyecto 5 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Residencial">
+                    <div class="overlay">
+                        <h3>Conjunto Residencial</h3>
+                        <p>Valencia · Vivienda colectiva</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <!-- Proyecto 6 -->
+                <div class="project-card reveal">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b46e96b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Espacio público">
+                    <div class="overlay">
+                        <h3>Plaza Central</h3>
+                        <p>Sevilla · Espacio público</p>
+                        <a href="#" class="btn btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Qué ofrecemos</p>
+                <h2>Servicios de <span class="copper-text">arquitectura</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <i class="fas fa-home"></i>
+                    <h3>Arquitectura residencial</h3>
+                    <p>Viviendas unifamiliares, edificios de apartamentos y viviendas colectivas.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-building"></i>
+                    <h3>Arquitectura comercial</h3>
+                    <p>Oficinas, locales comerciales, hoteles y espacios corporativos.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-city"></i>
+                    <h3>Diseño urbano</h3>
+                    <p>Planeamiento de espacios públicos, plazas y parques urbanos.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-couch"></i>
+                    <h3>Interiorismo</h3>
+                    <p>Diseño de interiores residenciales, comerciales y de oficinas.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-draw-polygon"></i>
+                    <h3>Planeación arquitectónica</h3>
+                    <p>Estudios de viabilidad, planificación y gestión de proyectos.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-robot"></i>
+                    <h3>BIM Management</h3>
+                    <p>Coordinación de proyectos con metodología BIM.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO DE DISEÑO -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Metodología</p>
+                <h2>Nuestro <span class="copper-text">proceso</span></h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step reveal">
+                    <div class="step-number">01</div>
+                    <h3>Concepto</h3>
+                    <p>Investigación, análisis del sitio y primeras ideas.</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">02</div>
+                    <h3>Diseño</h3>
+                    <p>Desarrollo de planos, maquetas y visualizaciones 3D.</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">03</div>
+                    <h3>Planificación</h3>
+                    <p>Gestión de permisos, presupuestos y cronogramas.</p>
+                </div>
+                <div class="process-step reveal">
+                    <div class="step-number">04</div>
+                    <h3>Construcción</h3>
+                    <p>Dirección de obra y supervisión técnica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS SHOWCASE SLIDER -->
+    <section class="showcase">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">En detalle</p>
+                <h2>Proyectos en <span class="copper-text">construcción</span></h2>
+            </div>
+            <div class="showcase-slider">
+                <div class="showcase-track" id="showcaseTrack">
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Proyecto">
+                        <div class="showcase-info">
+                            <h3>Residencial Los Olivos</h3>
+                            <p>Madrid · 2025</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Proyecto">
+                        <div class="showcase-info">
+                            <h3>Torre Business Hub</h3>
+                            <p>Barcelona · 2024</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Proyecto">
+                        <div class="showcase-info">
+                            <h3>Hotel Miramar</h3>
+                            <p>Valencia · 2025</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b46e96b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Proyecto">
+                        <div class="showcase-info">
+                            <h3>Museo Atlántico</h3>
+                            <p>Las Palmas · 2026</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Proyecto">
+                        <div class="showcase-info">
+                            <h3>Residencial Los Olivos</h3>
+                            <p>Madrid · 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="showcase-control prev" id="showcasePrev"><i class="fas fa-chevron-left"></i></button>
+                <button class="showcase-control next" id="showcaseNext"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Opiniones</p>
+                <h2>Lo que dicen <span class="copper-text">nuestros clientes</span></h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <p>"Nódulo transformó nuestra visión en un edificio emblemático. Profesionalismo y creatividad excepcionales."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Cliente">
+                            <div>
+                                <h4>Carlos Méndez</h4>
+                                <span>CEO, Grupo Inmobiliario</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Un estudio que entiende la arquitectura como arte y funcionalidad. Proyecto entregado en tiempo y forma."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108777-3f0c5a0f9b3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Cliente">
+                            <div>
+                                <h4>Laura Fernández</h4>
+                                <span>Directora, Hotel Miramar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"El diseño de nuestra nueva sede ha superado todas las expectativas. Totalmente recomendados."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Cliente">
+                            <div>
+                                <h4>Javier Ruiz</h4>
+                                <span>Fundador, TechCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots" id="testimonialDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+        <div class="container">
+            <h2>Construyamos juntos el espacio que imaginas</h2>
+            <p>Cuéntanos tu proyecto y empecemos a diseñar el futuro.</p>
+            <a href="#contacto" class="btn btn-primary btn-large">Solicitar reunión <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Contacto</p>
+                <h2>Hablemos de tu <span class="copper-text">proyecto</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form reveal">
+                    <form action="#" method="post">
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Teléfono" required>
+                        <textarea rows="5" placeholder="Cuéntanos tu idea" required></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    </form>
+                </div>
+                <div class="contact-info reveal">
+                    <h3>Estudio Nódulo</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de la Arquitectura 45, Madrid</p>
+                    <p><i class="fas fa-phone"></i> +34 91 234 5678</p>
+                    <p><i class="fas fa-envelope"></i> estudio@noduloarq.com</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER MINIMALISTA -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">Nódulo<span>Arquitectura</span></a>
+                    <p>Diseñamos espacios que inspiran, construimos futuros sostenibles.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#estudio">Estudio</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Residencial</a></li>
+                        <li><a href="#">Comercial</a></li>
+                        <li><a href="#">Interiorismo</a></li>
+                        <li><a href="#">Urbanismo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026. Web creada por Alejandro Azcorra con inteligencia artificial.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón volver arriba -->
+    <button id="scrollToTop" class="scroll-top" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
